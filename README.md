@@ -90,3 +90,5 @@ Raw Reddit text, usernames, private annotations and credentials are not distribu
 Use GitHub's **Cite this repository** entry or [`CITATION.cff`](CITATION.cff) to reference the software and aggregate reproduction materials, and record the commit used.
 
 Rights remain with the respective authors and data owners.
+
+:)
